@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a24c0903-e288-4a0f-96cf-a64616f592a8">
+  <producedTypes>
+    <objectType typeId="01cd4a36-8b92-4ee0-b4b5-655c1be39d50" valueTypeId="ee98a9ca-d497-45d1-b858-4024e8acd742"/>
+    <managerType typeId="94c3e8a9-97fa-40e5-9222-77772f609f21" valueTypeId="1c1b339e-bf43-4aef-8de2-ad29e9545e77"/>
+  </producedTypes>
+  <name>СитатистикаПосещений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ситатистика посещений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.СитатистикаПосещений.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="b11eeea5-0867-461b-902a-344b08f24660">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
