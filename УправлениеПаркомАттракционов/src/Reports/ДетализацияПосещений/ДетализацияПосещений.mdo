@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d98ef11f-c2bb-4868-adb5-5294f565f8b4">
+  <producedTypes>
+    <objectType typeId="8ed4dda7-0724-4c31-b50a-2e3c661eba31" valueTypeId="b97fd229-922c-4d5d-8b00-391001a1ae41"/>
+    <managerType typeId="12f8075b-669c-4e1d-9569-7c9feb10e0ee" valueTypeId="c7f71972-9341-4cfa-85cd-5cd2f109f1f5"/>
+  </producedTypes>
+  <name>ДетализацияПосещений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Детализация посещений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <templates uuid="3d8a654b-0d0e-4e99-b947-bc08aedd9b4e">
+    <name>ОсновнаяСхемаКомпоновкиДаннных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки даннных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

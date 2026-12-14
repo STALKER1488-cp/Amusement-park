@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4b3b0df0-50f3-4927-8ecd-9bcb56522984">
+  <producedTypes>
+    <refType typeId="4551d2c6-c49d-434a-97f9-f40f284a6882" valueTypeId="7de24aa9-82b9-4955-82a7-b0580e7d6e35"/>
+    <listType typeId="955a452c-602e-4237-97b1-a7e690b71806" valueTypeId="38537c7f-1a26-420b-a0df-19485c8e0ca0"/>
+    <managerType typeId="1acd3ed1-f883-4b9f-bbc5-5f419beb323b" valueTypeId="490adc4f-94a0-4900-8617-ef5983c4cf1b"/>
+  </producedTypes>
+  <name>РолиПользователей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Роли пользователей</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="4532a499-0ea8-4447-9a8d-6be7cb7e97cb">
+    <name>Администратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Администратор</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="183c725e-f85e-4bb1-a8dc-14295b7c7d28">
+    <name>Кассир</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кассир</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9510d1e6-91c1-4775-8698-a6c1b5746668">
+    <name>ОператорАттракциона</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оператор аттракциона</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

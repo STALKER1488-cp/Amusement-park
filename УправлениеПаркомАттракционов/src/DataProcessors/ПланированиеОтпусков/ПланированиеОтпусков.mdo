@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ca6b3d87-e361-49d8-801a-8e12197bde08">
+  <producedTypes>
+    <objectType typeId="8b8d3f11-def5-4458-a396-b6962d9ed658" valueTypeId="8857a0e8-0531-4470-af18-5b742f8655c1"/>
+    <managerType typeId="b4a79223-f3e1-46cc-9563-1d71dd599fb6" valueTypeId="07a3cdc7-ace7-4f65-ba99-8e16b2e3c43b"/>
+  </producedTypes>
+  <name>ПланированиеОтпусков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Планирование отпусков</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ПланированиеОтпусков.Form.Форма</defaultForm>
+  <forms uuid="33dfa383-4a19-4bc6-9b6a-b58c88047f62">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

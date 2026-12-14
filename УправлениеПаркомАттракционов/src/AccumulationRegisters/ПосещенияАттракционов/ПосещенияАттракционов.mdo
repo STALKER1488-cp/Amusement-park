@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4a0c7da0-028f-4c4d-bcb9-da8bd3a5a7cb">
+  <producedTypes>
+    <selectionType typeId="3987c26d-c7bb-47dd-a645-0f2e1be42cab" valueTypeId="e217d9f7-5d29-46d1-b3de-fd365b78dfc2"/>
+    <listType typeId="224bf358-5b04-43c0-8f0b-d7fcc62c399a" valueTypeId="dfe1e05c-48b0-4eda-9149-71eca203986b"/>
+    <managerType typeId="31332782-5d08-4659-8e45-f24d3884fe04" valueTypeId="ef78daf0-9917-4efc-a6d7-e633d7edb70d"/>
+    <recordSetType typeId="d4aaa18e-628e-4edd-a719-ef7c93f10e3d" valueTypeId="2a4ef934-f8f3-4eac-8a9c-b7bc01b6f54f"/>
+    <recordKeyType typeId="9af580c0-aae1-4fd4-b057-67d5c2936528" valueTypeId="9c0d7a62-cd3c-4308-a673-a5206ea7e3af"/>
+    <recordType typeId="bb670abf-b873-48b5-8c10-f64346355cbc" valueTypeId="00bbca97-2e56-4c8f-8723-53c252202d2c"/>
+  </producedTypes>
+  <name>ПосещенияАттракционов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Посещения аттракционов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="9d3a8960-a765-4339-addc-b640eb8e97c3">
+    <name>Колличество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Колличество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="2c289b7c-c51e-48ea-97ac-b51cf36ad2e3">
+    <name>Аттракцион</name>
+    <synonym>
+      <key>ru</key>
+      <value>Аттракцион</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Аттракционы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="0676fad9-f65f-4dd8-9d9c-49c037cce7af">
+    <name>Клиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Клиент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Клиенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

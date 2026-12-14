@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="52fbd545-166e-475b-b92b-8c0b406fb636">
+  <producedTypes>
+    <selectionType typeId="98453e81-cac5-4626-a00a-9a7e5a84ef5f" valueTypeId="247b8408-265c-4f69-816b-04c5073e87c9"/>
+    <listType typeId="f31e6182-1103-456e-a9a5-6c59e98aa9c6" valueTypeId="f99e4a1b-2782-43e3-9ecb-1e20ed05c615"/>
+    <managerType typeId="44edb7c9-ced9-4b2e-b4a1-b2c9f498b180" valueTypeId="715a53e3-1cd5-4800-bdde-67edce221e32"/>
+    <recordSetType typeId="9cb48c37-fe72-4966-8b47-0812293460a9" valueTypeId="92f61058-fe74-4fc1-a4f0-d69e3d0a98c1"/>
+    <recordKeyType typeId="c2f66825-75b3-4c69-ac75-137c561d3958" valueTypeId="5f068d17-178b-4f1e-b2ac-e748581e93b8"/>
+    <recordType typeId="d61bfe58-91ae-4d0a-a234-fdacfda69255" valueTypeId="c107a853-7de9-4460-9350-297889507116"/>
+    <recordManagerType typeId="7b43cc35-b5ca-45bb-a9f4-07c000b92c87" valueTypeId="c2d3dd35-06e8-4e3f-a399-7e4a224b35d7"/>
+  </producedTypes>
+  <name>АктуальнаяШкалаБонуснойПрограммы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Актуальная шкала бонусной программы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="04ac86d9-b7a0-4df1-8bc9-cc2addee70a5">
+    <name>Шкала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шкала</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ШкалаБонуснойПрограммы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+</mdclass:InformationRegister>

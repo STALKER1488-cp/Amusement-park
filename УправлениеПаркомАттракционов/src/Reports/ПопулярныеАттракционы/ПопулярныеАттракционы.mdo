@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ffaabf4a-e2b8-48f9-83fb-b2c446af1487">
+  <producedTypes>
+    <objectType typeId="b1decff0-a5b5-4a49-92b8-9f5d8b8137c7" valueTypeId="2e7c7a99-e0b6-4e73-9ca4-70b2a138771e"/>
+    <managerType typeId="6096027e-4699-4768-8b06-a4c24ab638e7" valueTypeId="6defb571-849b-43be-acf3-5b459d618f94"/>
+  </producedTypes>
+  <name>ПопулярныеАттракционы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Популярные аттракционы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <templates uuid="f320189c-7e65-4323-965a-2603d156271f">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

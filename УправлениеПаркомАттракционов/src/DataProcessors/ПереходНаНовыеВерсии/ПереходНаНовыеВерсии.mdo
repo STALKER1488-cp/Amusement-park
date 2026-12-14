@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c16edd43-9824-458f-b380-c3689ab7571b">
+  <producedTypes>
+    <objectType typeId="0b102eeb-e5a0-48b9-b831-54cab1245c69" valueTypeId="68fb7a88-7237-4338-99dc-3f98efeac3bc"/>
+    <managerType typeId="1f14c965-a951-4f8e-951c-a65744f1e359" valueTypeId="74b02b8e-c33c-4e10-a94e-26c281e94a70"/>
+  </producedTypes>
+  <name>ПереходНаНовыеВерсии</name>
+  <synonym>
+    <key>ru</key>
+    <value>Переход на новые версии</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ПереходНаНовыеВерсии.Form.Форма</defaultForm>
+  <forms uuid="106164e2-2732-4512-9b46-f6e5e454bf64">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

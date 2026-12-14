@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1a6acb1c-9602-4cf1-a9ed-1276df3f9779">
+  <name>Персонал</name>
+  <synonym>
+    <key>ru</key>
+    <value>Персонал</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Пользователи</content>
+  <content>Document.ПланированиеОтсутствия</content>
+  <content>DataProcessor.ПланированиеОтпусков</content>
+  <content>InformationRegister.ПлановыеОтсутствия</content>
+</mdclass:Subsystem>

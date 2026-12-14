@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b2e26068-19f8-4ec8-9843-2d943ba56f82">
+  <producedTypes>
+    <objectType typeId="39b997ff-14df-4a5c-bddb-63b3140dd33e" valueTypeId="bce54525-2340-4e8c-85c8-f155dde0e92a"/>
+    <refType typeId="f6ada0cf-bc53-45ca-b451-accdfa443d96" valueTypeId="25f4ac22-1ec0-4070-97ef-71cd540d254b"/>
+    <selectionType typeId="2c5143de-3f83-4903-bf7a-24db7963881d" valueTypeId="f4d5129e-62ed-4c3d-a3f8-03e43ad0af9b"/>
+    <listType typeId="6ac14ecf-6c10-44c8-8b6d-2f43f938a1e2" valueTypeId="905450cb-c415-4fa4-b159-4d7277e85b42"/>
+    <managerType typeId="d1fb4038-ed1c-49e5-a51e-07fd5652fe20" valueTypeId="fa0d3d5d-50f7-440d-98aa-2453805b4c79"/>
+  </producedTypes>
+  <name>Пользователи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пользователи</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Пользователи.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Пользователь</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.Пользователи.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="f6202ea6-e728-4af0-a9b0-985ef5188ae3">
+    <name>ИдентификаторПользователяИБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор пользователя ИБ</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="31d7f5ad-ff7a-4bcc-9d72-3d52340d4480">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

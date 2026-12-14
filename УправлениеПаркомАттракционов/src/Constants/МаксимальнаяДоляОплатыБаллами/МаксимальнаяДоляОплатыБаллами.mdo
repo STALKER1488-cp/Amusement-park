@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="508aca43-5c31-4930-be9a-4b14138cd848">
+  <producedTypes>
+    <managerType typeId="ee780914-7a64-4fee-bf29-e9bc40f0f52b" valueTypeId="108951eb-93ae-4f10-b222-0027eca2c5ae"/>
+    <valueManagerType typeId="1f2ea30a-5fb3-401b-8fcb-d3711c3b4753" valueTypeId="9442d90a-5f1e-4f6a-be62-291695bcbfa9"/>
+    <valueKeyType typeId="d2a16fa1-b943-485b-acaf-f164ba5a289a" valueTypeId="b0c21952-90ad-4a3a-8b87-e3257ef8f739"/>
+  </producedTypes>
+  <name>МаксимальнаяДоляОплатыБаллами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимальная доля оплаты баллами</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>3</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="058e355d-8dc1-4295-80d9-2babf204dd48">
+  <name>Посещения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Посещения</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.Аттракционы</content>
+  <content>Document.ПосещениеАттракционов</content>
+  <content>Report.СитатистикаПосещений</content>
+  <content>Report.ПопулярныеАттракционы</content>
+  <content>AccumulationRegister.АктивныеПосщения</content>
+  <content>AccumulationRegister.ПосещенияАттракционов</content>
+  <content>Role.ОператорАттракциона</content>
+  <content>Report.ДетализацияПосещений</content>
+</mdclass:Subsystem>

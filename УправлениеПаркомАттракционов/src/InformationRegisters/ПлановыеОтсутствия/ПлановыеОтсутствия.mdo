@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9968b8cc-f832-44b7-874d-3933dc5dd2ac">
+  <producedTypes>
+    <selectionType typeId="bd55e489-e630-442f-be4d-1ee79536347a" valueTypeId="42a79c6e-211a-4569-820b-448fecea3fb7"/>
+    <listType typeId="e65da6ad-c49e-4277-8e09-91b866265681" valueTypeId="c69498ef-c810-4a51-a1bb-c2f4b4f9faa6"/>
+    <managerType typeId="112223f3-252a-4f1a-8bc0-99c445a11be8" valueTypeId="a2bce1c2-634c-44cf-ae9e-6a0b84f62b92"/>
+    <recordSetType typeId="e9108daa-5867-4912-99b1-1550ee156b5e" valueTypeId="7b6c6a70-7765-4b9e-a22a-5e38c6bc7e40"/>
+    <recordKeyType typeId="af2e330a-a13e-4a2d-8529-a8a7a4b90cde" valueTypeId="8578c592-ca49-4caf-90fc-b114e7a367d2"/>
+    <recordType typeId="f98e384c-0fc2-4485-895a-7ea4e4997995" valueTypeId="65a1f57a-ca50-41fd-8cf6-04eb471d7969"/>
+    <recordManagerType typeId="a31574dd-f398-41bd-b036-3ec277be0a63" valueTypeId="6613a655-3988-47f6-b9e8-a68ae21af02f"/>
+  </producedTypes>
+  <name>ПлановыеОтсутствия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Плановые отсутствия</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="a7e70987-2d27-4ed0-9130-8d1ad70a254d">
+    <name>ДатаНачала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата начала</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="77a4f598-91ed-44fa-9ea5-e2196b5f7953">
+    <name>ДатаОкончания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата окончания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="6b852666-d93c-413a-b329-ebe11ec616f3">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

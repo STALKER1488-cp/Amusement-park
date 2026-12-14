@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="11578550-3a2b-4095-a898-05712beb293b">
+  <producedTypes>
+    <selectionType typeId="5c67d332-0bfb-44ee-9915-f7d6b239f41b" valueTypeId="efcd1d32-b8b3-4b07-83b5-c3b16f68b965"/>
+    <listType typeId="55a74d2a-f8fc-49b4-9458-4a9d75fec108" valueTypeId="e0692973-5bea-4858-9999-b7d824277e62"/>
+    <managerType typeId="8799df12-8dc3-438e-9a2c-42c47b9369de" valueTypeId="36eb86df-2b3c-41d0-a95b-2648d997b8e1"/>
+    <recordSetType typeId="a39c2bf7-9601-4aae-98bb-2506deb091e3" valueTypeId="f569c0e3-28c3-4eed-88aa-baf3e1f55c30"/>
+    <recordKeyType typeId="e8e221f2-17f3-43ff-a9a8-a9fc08d6e5cc" valueTypeId="9c8da72c-7fdb-4621-b53b-fbc062055ebe"/>
+    <recordType typeId="ab9dd1ee-ba62-4aa0-83fd-70695b18b7ae" valueTypeId="d4e386fe-e3dc-4c91-9a1b-3b785009c7cf"/>
+  </producedTypes>
+  <name>БонусныеБаллыКлиентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бонусные баллы клиентов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="a7d71551-fd4e-449c-be6d-afc97842cc18">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="0ed6f513-3aeb-430c-a4bf-fa8cb807239b">
+    <name>Клиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Клиент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Клиенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

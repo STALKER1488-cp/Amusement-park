@@ -7,8 +7,8 @@
 	<dataSet xsi:type="DataSetQuery">
 		<name>НаборДанных1</name>
 		<field xsi:type="DataSetFieldField">
-			<dataPath>Аттракцион</dataPath>
-			<field>Аттракцион</field>
+			<dataPath>ВидАттракциона</dataPath>
+			<field>ВидАттракциона</field>
 			<role>
 				<dcscom:dimension>true</dcscom:dimension>
 			</role>
@@ -51,9 +51,22 @@
 			<dataPath>Основания</dataPath>
 			<field>Основания</field>
 		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Аттракцион</dataPath>
+			<field>Аттракцион</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Аттракцион</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ
-	АктивныеПосщенияОстаткиИОбороты.Аттракцион КАК Аттракцион,
+	АктивныеПосщенияОстаткиИОбороты.ВидАттракциона КАК Аттракцион,
 	АктивныеПосщенияОстаткиИОбороты.КолличествоПосещенийНачальныйОстаток КАК КолличествоПосещенийНачальныйОстаток,
 	АктивныеПосщенияОстаткиИОбороты.КолличествоПосещенийПриход КАК КолличествоПосещенийПриход,
 	АктивныеПосщенияОстаткиИОбороты.КолличествоПосещенийРасход КАК КолличествоПосещенийРасход,
@@ -193,7 +206,7 @@
 				<dcsset:item xsi:type="dcsset:StructureItemGroup">
 					<dcsset:groupItems>
 						<dcsset:item xsi:type="dcsset:GroupItemField">
-							<dcsset:field>Аттракцион</dcsset:field>
+							<dcsset:field>ВидАттракциона</dcsset:field>
 							<dcsset:groupType>Items</dcsset:groupType>
 							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
 						</dcsset:item>
