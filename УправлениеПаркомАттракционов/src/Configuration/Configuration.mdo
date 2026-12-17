@@ -82,6 +82,6 @@
   <informationRegisters>InformationRegister.ЦеныНоменклатуры</informationRegisters>
   <accumulationRegisters>AccumulationRegister.АктивныеПосщения</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.БонусныеБаллыКлиентов</accumulationRegisters>
-  <accumulationRegisters>AccumulationRegister.ПосещенияАттракционов</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.ПосещениеАттракционов</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.Продажи</accumulationRegisters>
 </mdclass:Configuration>

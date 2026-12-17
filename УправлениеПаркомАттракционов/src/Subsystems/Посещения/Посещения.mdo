@@ -12,7 +12,7 @@
   <content>Report.СитатистикаПосещений</content>
   <content>Report.ПопулярныеАттракционы</content>
   <content>AccumulationRegister.АктивныеПосщения</content>
-  <content>AccumulationRegister.ПосещенияАттракционов</content>
+  <content>AccumulationRegister.ПосещениеАттракционов</content>
   <content>Role.ОператорАттракциона</content>
   <content>Report.ДетализацияПосещений</content>
 </mdclass:Subsystem>

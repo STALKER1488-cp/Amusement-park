@@ -8,19 +8,20 @@
     <recordKeyType typeId="9af580c0-aae1-4fd4-b057-67d5c2936528" valueTypeId="9c0d7a62-cd3c-4308-a673-a5206ea7e3af"/>
     <recordType typeId="bb670abf-b873-48b5-8c10-f64346355cbc" valueTypeId="00bbca97-2e56-4c8f-8723-53c252202d2c"/>
   </producedTypes>
-  <name>ПосещенияАттракционов</name>
+  <name>ПосещениеАттракционов</name>
   <synonym>
     <key>ru</key>
-    <value>Посещения аттракционов</value>
+    <value>Посещение аттракционов</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
   <dataLockControlMode>Managed</dataLockControlMode>
   <enableTotalsSplitting>true</enableTotalsSplitting>
   <resources uuid="9d3a8960-a765-4339-addc-b640eb8e97c3">
-    <name>Колличество</name>
+    <name>Количество</name>
     <synonym>
       <key>ru</key>
-      <value>Колличество</value>
+      <value>Количество</value>
     </synonym>
     <type>
       <types>Number</types>
